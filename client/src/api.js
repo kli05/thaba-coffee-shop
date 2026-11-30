@@ -15,6 +15,7 @@ async function request(path, { method = 'GET', body, staff = false } = {}) {
   let res;
   try {
     res = await fetch(`${BASE}${path}`, { method, headers, body: body !== undefined ? JSON.stringify(body) : undefined });
+    console.log(`${BASE}${path)
   } catch {
     throw new Error('Cannot reach the server. If it was idle it may be waking up - wait a moment and try again.');
   }
